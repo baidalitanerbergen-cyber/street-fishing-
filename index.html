@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>My Fishing Hobby</title>
+
+    <style>
+
+        body {
+            font-family: Arial;
+            background-color: white;
+            margin: 20px;
+        }
+
+        header {
+            background-color: lightgreen;
+            padding: 20px;
+            text-align: center;
+        }
+
+        nav {
+            margin-top: 20px;
+        }
+
+        nav a {
+            display: inline-block;
+            margin: 10px;
+            padding: 12px 20px;
+            background-color: green;
+            color: white;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        section {
+            margin-top: 20px;
+            padding: 15px;
+            border: 1px solid lightgray;
+            border-radius: 10px;
+        }
+
+        img {
+            width: 300px;
+            border-radius: 10px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+
+        table, th, td {
+            border: 1px solid black;
+            padding: 10px;
+        }
+
+        button {
+            margin-top: 10px;
+            padding: 10px;
+            background-color: lightgreen;
+            border: none;
+            border-radius: 5px;
+        }
+
+        footer {
+            margin-top: 20px;
+            background-color: lightgray;
+            padding: 10px;
+            text-align: center;
+            border-radius: 10px;
+        }
+
+        #hiddenText {
+            display: none;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <header>
+
+        <h1 id="title">My Fishing Hobby</h1>
+
+        <nav>
+
+            <a href="#about">
+                About Me
+            </a>
+
+            <a href="#table">
+                Fishing
+            </a>
+
+            <a href="#contact">
+                Contact
+            </a>
+
+        </nav>
+
+    </header>
+
+    <section id="about">
+
+        <h2>About Me</h2>
+
+        <img src="https://pin.it/1URX4oSla" alt="Street fishing">
+
+        <p>
+            Hello! My name is Alikhan.
+            I am 16 years old and I study in 10th grade.
+        </p>
+
+        <p>
+            My hobby is summer fishing.
+            I only like perch fishing.
+            I enjoy ultralight fishing with soft plastic lures.
+        </p>
+
+    </section>
+
+    <section id="table">
+
+        <h2>Best Perch Lures</h2>
+
+        <table>
+
+            <tr>
+                <th>Color</th>
+                <th>Shape</th>
+                <th>Company</th>
+                <th>Water</th>
+                <th>Result</th>
+            </tr>
+
+            <tr>
+                <td>Dark Blue</td>
+                <td>Micro Jig</td>
+                <td>Keitech</td>
+                <td>Clear</td>
+                <td>Very Good</td>
+            </tr>
+
+            <tr>
+                <td>Green Pumpkin</td>
+                <td>Worm</td>
+                <td>Fanatik</td>
+                <td>Lake</td>
+                <td>Excellent</td>
+            </tr>
+
+            <tr>
+                <td>Yellow</td>
+                <td>Vibrotail</td>
+                <td>Select</td>
+                <td>River</td>
+                <td>Good</td>
+            </tr>
+
+            <tr>
+                <td>Dark Green</td>
+                <td>Creature</td>
+                <td>Crazy Fish</td>
+                <td>Pond</td>
+                <td>Excellent</td>
+            </tr>
+
+            <tr>
+                <td>Blue Silver</td>
+                <td>Slug</td>
+                <td>Keitech</td>
+                <td>Clear</td>
+                <td>Very Good</td>
+            </tr>
+
+            <tr>
+                <td>Green</td>
+                <td>Twister</td>
+                <td>Fanatik</td>
+                <td>River</td>
+                <td>Good</td>
+            </tr>
+
+            <tr>
+                <td>Yellow Gold</td>
+                <td>Shad</td>
+                <td>Select</td>
+                <td>Lake</td>
+                <td>Good</td>
+            </tr>
+
+            <tr>
+                <td>Dark Blue</td>
+                <td>Larva</td>
+                <td>Crazy Fish</td>
+                
+                <td>Pond</td>
+                <td>Excellent</td>
+            </tr>
+
+            <tr>
+                <td>Green Pumpkin</td>
+                <td>Micro Worm</td>
+                <td>Keitech</td>
+                <td>River</td>
+                <td>Excellent</td>
+            </tr>
+
+            <tr>
+                <td>Dark Green</td>
+                <td>Bug</td>
+                <td>Fanatik</td>
+                <td>Lake</td>
+                <td>Very Good</td>
+            </tr>
+
+        </table>
+
+        <p>
+            I like natural lure colors because perch attacks them better.
+            My favorite colors are dark blue, green and yellow.
+        </p>
+
+    </section>
+
+    <section id="contact">
+
+        <h2>Contact Me</h2>
+
+        <p>
+            If you need fishing tips, you can contact me!
+        </p>
+
+        <input type="text"
+               id="nameInput"
+               placeholder="Enter your name">
+
+        <br>
+
+        <button onclick="showMessage()">
+            Send
+        </button>
+
+        <button onclick="darkMode()">
+            Dark Mode
+        </button>
+
+        <p id="hiddenText">
+            Thanks for visiting my fishing website!
+        </p>
+
+    </section>
+
+    <footer>
+
+        <p>
+            Created by Alikhan
+        </p>
+
+    </footer>
+
+    <script>
+
+        function showMessage() {
+
+            let name =
+                document.getElementById("nameInput").value;
+
+            document.getElementById("title").innerHTML =
+                "Hello " + name;
+
+            alert("Welcome " + name);
+
+            document.getElementById("hiddenText").style.display =
+                "block";
+        }
+
+        function darkMode() {
+
+            document.body.style.backgroundColor = "black";
+
+            document.body.style.color = "white";
+        }
+
+    </script>
+
+</body>
+
+</html>
